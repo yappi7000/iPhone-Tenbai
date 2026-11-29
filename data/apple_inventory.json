@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:37:39.570397+00:00",
+  "generated_at": "2026-11-29T17:40:56.101470+00:00",
   "source": "Apple Japan retail pickup",
   "anchors": {
     "tokyo": "100-0005",
@@ -3719,8 +3719,8 @@
       "request_successes": 5,
       "request_errors": [],
       "overall_status": "ok",
-      "available_store_count": 5,
-      "unavailable_store_count": 6,
+      "available_store_count": 4,
+      "unavailable_store_count": 7,
       "stores": [
         {
           "store_number": "R711",
@@ -3747,10 +3747,10 @@
           "store_name": "梅田",
           "state": "大阪府",
           "city": "大阪市",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R005",
