@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:29:07.898248+00:00",
+  "generated_at": "2026-12-09T16:23:28.061259+00:00",
   "source": "Apple Japan retail pickup",
   "anchors": {
     "tokyo": "100-0005",
@@ -30,16 +30,6 @@
       "longitude": 139.76587451661862,
       "reservation_url": "http://www.apple.com/jp/retail/ginza"
     },
-    "R224": {
-      "store_number": "R224",
-      "name": "表参道",
-      "state": "東京都",
-      "city": "渋谷区",
-      "postal_code": "150-0001",
-      "latitude": 35.666129,
-      "longitude": 139.710932,
-      "reservation_url": "http://www.apple.com/jp/retail/omotesando"
-    },
     "R128": {
       "store_number": "R128",
       "name": "新宿",
@@ -59,16 +49,6 @@
       "latitude": 35.66196,
       "longitude": 139.69978,
       "reservation_url": "http://www.apple.com/jp/retail/shibuya"
-    },
-    "R710": {
-      "store_number": "R710",
-      "name": "川崎",
-      "state": "神奈川県",
-      "city": "川崎市",
-      "postal_code": "212-0013",
-      "latitude": 35.532695,
-      "longitude": 139.695856,
-      "reservation_url": "http://www.apple.com/jp/retail/kawasaki"
     },
     "R005": {
       "store_number": "R005",
@@ -119,6 +99,26 @@
       "latitude": 33.587908,
       "longitude": 130.397033,
       "reservation_url": "http://www.apple.com/jp/retail/fukuoka"
+    },
+    "R224": {
+      "store_number": "R224",
+      "name": "表参道",
+      "state": "東京都",
+      "city": "渋谷区",
+      "postal_code": "150-0001",
+      "latitude": 35.666129,
+      "longitude": 139.710932,
+      "reservation_url": "http://www.apple.com/jp/retail/omotesando"
+    },
+    "R710": {
+      "store_number": "R710",
+      "name": "川崎",
+      "state": "神奈川県",
+      "city": "川崎市",
+      "postal_code": "212-0013",
+      "latitude": 35.532695,
+      "longitude": 139.695856,
+      "reservation_url": "http://www.apple.com/jp/retail/kawasaki"
     }
   },
   "products": {
@@ -647,8 +647,8 @@
       "request_successes": 5,
       "request_errors": [],
       "overall_status": "ok",
-      "available_store_count": 10,
-      "unavailable_store_count": 1,
+      "available_store_count": 9,
+      "unavailable_store_count": 2,
       "stores": [
         {
           "store_number": "R711",
@@ -745,10 +745,10 @@
           "store_name": "川崎",
           "state": "神奈川県",
           "city": "川崎市",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R048",
@@ -903,8 +903,8 @@
       "request_successes": 5,
       "request_errors": [],
       "overall_status": "ok",
-      "available_store_count": 11,
-      "unavailable_store_count": 0,
+      "available_store_count": 9,
+      "unavailable_store_count": 2,
       "stores": [
         {
           "store_number": "R711",
@@ -991,20 +991,20 @@
           "store_name": "表参道",
           "state": "東京都",
           "city": "渋谷区",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R710",
           "store_name": "川崎",
           "state": "神奈川県",
           "city": "川崎市",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R048",
@@ -1799,8 +1799,8 @@
       "request_successes": 5,
       "request_errors": [],
       "overall_status": "ok",
-      "available_store_count": 11,
-      "unavailable_store_count": 0,
+      "available_store_count": 10,
+      "unavailable_store_count": 1,
       "stores": [
         {
           "store_number": "R711",
@@ -1867,10 +1867,10 @@
           "store_name": "新宿",
           "state": "東京都",
           "city": "新宿区",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R119",
