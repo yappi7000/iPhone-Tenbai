@@ -3,23 +3,23 @@
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 224000,
+        "price": 223000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734546",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:07",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 223500,
+        "price": 223000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:17",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:33",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -28,13 +28,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:17",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:33",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 10,
       "success": 3,
@@ -90,41 +90,51 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734591": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 223000,
+        "price": 222000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734591",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:07",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイル一番",
-        "price": 223000,
+        "price": 222000,
         "url": "https://www.mobile-ichiban.com/Prod/1",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:24",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:38",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取楽園",
+        "price": 221000,
+        "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:37:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 222500,
+        "price": 221000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:18",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:32",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -133,24 +143,24 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:18",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:32",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 10,
-      "success": 4,
+      "success": 5,
       "no_price": 0,
-      "failed": 6,
+      "failed": 5,
       "stopped": 0,
       "failures": {
         "connection_error": 1,
         "timeout": 0,
         "blocked": 4,
-        "extraction_failed": 1
+        "extraction_failed": 0
       },
       "stores": [
         {
@@ -167,7 +177,7 @@
         },
         {
           "store": "買取楽園",
-          "outcome": "extraction_failed"
+          "outcome": "success"
         },
         {
           "store": "買取一丁目",
@@ -195,9 +205,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734645": {
     "stores": [
@@ -208,13 +218,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:07",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 10,
       "success": 1,
@@ -270,66 +280,66 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734690": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 224000,
+        "price": 223000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734690",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:28",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取楽園",
-        "price": 223500,
-        "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:57:28",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:43",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 223500,
+        "price": 223000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:31",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:46",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
-        "price": 223500,
+        "price": 223000,
         "url": "https://mobile-mix.jp/?category=7",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:31",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:46",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイル一番",
-        "price": 223500,
+        "price": 223000,
         "url": "https://www.mobile-ichiban.com/Prod/1",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:36",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:51",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取楽園",
+        "price": 222000,
+        "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:37:43",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 5,
@@ -385,26 +395,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734744": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 261400,
+        "price": 261000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734744",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:28",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:43",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -460,31 +470,31 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734799": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 260400,
+        "price": 260000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734799",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:28",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:43",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 260100,
+        "price": 260000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:32",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -493,13 +503,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:32",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 3,
@@ -555,9 +565,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734843": {
     "stores": [
@@ -568,18 +578,28 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:52",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取ルデヤ",
-        "price": 260200,
+        "price": 260000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734843",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:52",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 260000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:37:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイル一番",
@@ -588,18 +608,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:45",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 259600,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:57:40",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:00",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -608,13 +618,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:40",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 5,
@@ -670,26 +680,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734898": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 261400,
+        "price": 261000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734898",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:52",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -745,26 +755,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734942": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 330000,
+        "price": 329000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734942",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:37:52",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -820,12 +830,22 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734997": {
     "stores": [
+      {
+        "store": "買取ルデヤ",
+        "price": 327000,
+        "url": "https://kaitori-rudeya.com/search/index/4549995734997",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:01",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
       {
         "store": "モバイルMIX",
         "price": 327000,
@@ -833,18 +853,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:50",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 326800,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:57:50",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:04",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
@@ -853,8 +863,18 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:46",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:01",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 326000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:04",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイル一番",
@@ -863,24 +883,24 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
-      "success": 4,
+      "success": 5,
       "no_price": 0,
-      "failed": 2,
+      "failed": 1,
       "stopped": 4,
       "failures": {
         "connection_error": 1,
         "timeout": 0,
         "blocked": 0,
-        "extraction_failed": 1
+        "extraction_failed": 0
       },
       "stores": [
         {
@@ -893,7 +913,7 @@
         },
         {
           "store": "買取ルデヤ",
-          "outcome": "extraction_failed"
+          "outcome": "success"
         },
         {
           "store": "買取楽園",
@@ -925,9 +945,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735048": {
     "stores": [
@@ -938,18 +958,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:46",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 328800,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:57:50",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:01",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取ルデヤ",
@@ -958,8 +968,18 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:46",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:01",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 328000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:04",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイル一番",
@@ -968,8 +988,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -978,13 +998,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:50",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:04",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 5,
@@ -1040,26 +1060,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735093": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 330000,
+        "price": 329000,
         "url": "https://kaitori-rudeya.com/search/index/4549995735093",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:46",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:01",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -1115,9 +1135,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735147": {
     "stores": [
@@ -1128,8 +1148,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -1138,13 +1158,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:59",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:14",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 2,
@@ -1200,9 +1220,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735192": {
     "stores": [
@@ -1213,8 +1233,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
@@ -1223,8 +1243,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -1233,13 +1253,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:59",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:14",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 3,
@@ -1295,9 +1315,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735246": {
     "stores": [
@@ -1308,13 +1328,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:57:55",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:10",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -1370,9 +1390,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995735291": {
     "stores": [
@@ -1383,8 +1403,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:06",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:19",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
@@ -1393,8 +1413,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -1403,8 +1423,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:22",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
@@ -1413,13 +1433,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:06",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:19",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 4,
@@ -1475,136 +1495,31 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734140": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 210400,
+        "price": 208000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734140",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:06",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:19",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 210100,
+        "price": 207000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "モバイルMIX",
-        "price": 209000,
-        "url": "https://mobile-mix.jp/?category=7",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      }
-    ],
-    "fetch_status": "ok",
-    "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
-      "target_stores": 10,
-      "attempted": 6,
-      "success": 3,
-      "no_price": 1,
-      "failed": 2,
-      "stopped": 4,
-      "failures": {
-        "connection_error": 1,
-        "timeout": 0,
-        "blocked": 0,
-        "extraction_failed": 1
-      },
-      "stores": [
-        {
-          "store": "モバステ",
-          "outcome": "stopped"
-        },
-        {
-          "store": "森森買取",
-          "outcome": "connection_error"
-        },
-        {
-          "store": "買取ルデヤ",
-          "outcome": "success"
-        },
-        {
-          "store": "買取楽園",
-          "outcome": "extraction_failed"
-        },
-        {
-          "store": "買取一丁目",
-          "outcome": "success"
-        },
-        {
-          "store": "iPhone買取価格表",
-          "outcome": "stopped"
-        },
-        {
-          "store": "買取wiki",
-          "outcome": "stopped"
-        },
-        {
-          "store": "モバイルMIX",
-          "outcome": "success"
-        },
-        {
-          "store": "モバイル一番",
-          "outcome": "no_price"
-        },
-        {
-          "store": "買取商店",
-          "outcome": "stopped"
-        }
-      ]
-    },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
-  },
-  "4549995734157": {
-    "stores": [
-      {
-        "store": "買取ルデヤ",
-        "price": 209400,
-        "url": "https://kaitori-rudeya.com/search/index/4549995734157",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:06",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 209100,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取楽園",
-        "price": 209000,
-        "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:06",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:23",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -1613,13 +1528,118 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:09",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:23",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
+      "target_stores": 10,
+      "attempted": 6,
+      "success": 3,
+      "no_price": 1,
+      "failed": 2,
+      "stopped": 4,
+      "failures": {
+        "connection_error": 1,
+        "timeout": 0,
+        "blocked": 0,
+        "extraction_failed": 1
+      },
+      "stores": [
+        {
+          "store": "モバステ",
+          "outcome": "stopped"
+        },
+        {
+          "store": "森森買取",
+          "outcome": "connection_error"
+        },
+        {
+          "store": "買取ルデヤ",
+          "outcome": "success"
+        },
+        {
+          "store": "買取楽園",
+          "outcome": "extraction_failed"
+        },
+        {
+          "store": "買取一丁目",
+          "outcome": "success"
+        },
+        {
+          "store": "iPhone買取価格表",
+          "outcome": "stopped"
+        },
+        {
+          "store": "買取wiki",
+          "outcome": "stopped"
+        },
+        {
+          "store": "モバイルMIX",
+          "outcome": "success"
+        },
+        {
+          "store": "モバイル一番",
+          "outcome": "no_price"
+        },
+        {
+          "store": "買取商店",
+          "outcome": "stopped"
+        }
+      ]
+    },
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
+  },
+  "4549995734157": {
+    "stores": [
+      {
+        "store": "買取ルデヤ",
+        "price": 207000,
+        "url": "https://kaitori-rudeya.com/search/index/4549995734157",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:19",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取楽園",
+        "price": 207000,
+        "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:19",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 205000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:23",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "モバイルMIX",
+        "price": 205000,
+        "url": "https://mobile-mix.jp/?category=7",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:23",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      }
+    ],
+    "fetch_status": "ok",
+    "fetch_summary": {
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 4,
@@ -1675,26 +1695,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734164": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 211400,
+        "price": 209000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734164",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:15",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:28",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -1750,57 +1770,67 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734171": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 211400,
+        "price": 208000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734171",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:15",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:28",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
-        "price": 210000,
+        "price": 208000,
         "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:15",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:28",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 207000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:32",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
-        "price": 209000,
+        "price": 207000,
         "url": "https://mobile-mix.jp/?category=7",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:19",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:32",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
-      "success": 3,
+      "success": 4,
       "no_price": 1,
-      "failed": 2,
+      "failed": 1,
       "stopped": 4,
       "failures": {
         "connection_error": 1,
         "timeout": 0,
         "blocked": 0,
-        "extraction_failed": 1
+        "extraction_failed": 0
       },
       "stores": [
         {
@@ -1821,7 +1851,7 @@
         },
         {
           "store": "買取一丁目",
-          "outcome": "extraction_failed"
+          "outcome": "success"
         },
         {
           "store": "iPhone買取価格表",
@@ -1845,26 +1875,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734188": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 245400,
+        "price": 243000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734188",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:15",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:28",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -1920,41 +1950,41 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734195": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 240400,
+        "price": 238000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734195",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:24",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:37",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
-        "price": 240000,
+        "price": 238000,
         "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:24",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:37",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 239100,
+        "price": 237000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:27",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:41",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -1963,13 +1993,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:27",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:41",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 4,
@@ -2025,26 +2055,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734201": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 245400,
+        "price": 243000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734201",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:24",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:37",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -2100,26 +2130,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734218": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 245400,
+        "price": 243000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734218",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:24",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:37",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -2175,31 +2205,31 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734225": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 295900,
+        "price": 295000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734225",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:33",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
-        "price": 295600,
+        "price": 295000,
         "url": "https://www.1-chome.com/keitai",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:50",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -2208,13 +2238,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:50",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 3,
@@ -2270,41 +2300,41 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734232": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 295900,
+        "price": 295000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734232",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:33",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 295600,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
-        "price": 295500,
+        "price": 295000,
         "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:33",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 295000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:50",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -2313,13 +2343,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:37",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:50",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 4,
@@ -2375,26 +2405,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734249": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 302900,
+        "price": 302000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734249",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:33",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:47",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -2450,41 +2480,41 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734256": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 295900,
+        "price": 295000,
         "url": "https://kaitori-rudeya.com/search/index/4549995734256",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:43",
-        "observed_at": "2026-12-13T09:57:07.527Z"
-      },
-      {
-        "store": "買取一丁目",
-        "price": 295600,
-        "url": "https://www.1-chome.com/keitai",
-        "condition": "unopened",
-        "scope": "jan",
-        "color_verified": true,
-        "checked_at": "2026/12/13 18:58:47",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
-        "price": 295500,
+        "price": 295000,
         "url": "https://www.keitairakuen.com/product-category/keitai/iphone/",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:43",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
+      },
+      {
+        "store": "買取一丁目",
+        "price": 295000,
+        "url": "https://www.1-chome.com/keitai",
+        "condition": "unopened",
+        "scope": "jan",
+        "color_verified": true,
+        "checked_at": "2026/12/14 19:38:59",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "モバイルMIX",
@@ -2493,13 +2523,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:47",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:59",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 4,
@@ -2555,9 +2585,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734263": {
     "stores": [
@@ -2568,13 +2598,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:43",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -2630,9 +2660,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734270": {
     "stores": [
@@ -2643,8 +2673,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:43",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
@@ -2653,8 +2683,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:47",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:59",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
@@ -2663,13 +2693,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:43",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:38:55",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 3,
@@ -2725,9 +2755,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734287": {
     "stores": [
@@ -2738,13 +2768,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:52",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:05",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 1,
@@ -2800,9 +2830,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995734294": {
     "stores": [
@@ -2813,8 +2843,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:52",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:05",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取一丁目",
@@ -2823,8 +2853,8 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:56",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:08",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       },
       {
         "store": "買取楽園",
@@ -2833,13 +2863,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:52",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:05",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 10,
       "attempted": 6,
       "success": 3,
@@ -2895,9 +2925,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995649284": {
     "name": "iPhone 17 Pro Max 256GB シルバー",
@@ -4212,18 +4242,18 @@
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 348000,
+        "price": 346000,
         "url": "https://kaitori-rudeya.com/search/index/4549995732641",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:58:52",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:05",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4259,26 +4289,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732696": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 350000,
+        "price": 348000,
         "url": "https://kaitori-rudeya.com/search/index/4549995732696",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:01",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:13",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4314,26 +4344,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732740": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 388000,
+        "price": 386000,
         "url": "https://kaitori-rudeya.com/search/index/4549995732740",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:01",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:13",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4369,26 +4399,26 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732795": {
     "stores": [
       {
         "store": "買取ルデヤ",
-        "price": 390000,
+        "price": 388000,
         "url": "https://kaitori-rudeya.com/search/index/4549995732795",
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:01",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:13",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4424,9 +4454,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732849": {
     "stores": [
@@ -4437,13 +4467,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:04",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:16",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4479,9 +4509,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732894": {
     "stores": [
@@ -4492,13 +4522,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:04",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:16",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4534,9 +4564,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732948": {
     "stores": [
@@ -4547,13 +4577,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:04",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:16",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4589,9 +4619,9 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   },
   "4549995732993": {
     "stores": [
@@ -4602,13 +4632,13 @@
         "condition": "unopened",
         "scope": "jan",
         "color_verified": true,
-        "checked_at": "2026/12/13 18:59:08",
-        "observed_at": "2026-12-13T09:57:07.527Z"
+        "checked_at": "2026/12/14 19:39:23",
+        "observed_at": "2026-12-14T10:37:22.674Z"
       }
     ],
     "fetch_status": "ok",
     "fetch_summary": {
-      "checked_at": "2026-12-13T09:59:17.966Z",
+      "checked_at": "2026-12-14T10:39:32.778Z",
       "target_stores": 5,
       "attempted": 2,
       "success": 1,
@@ -4644,8 +4674,8 @@
         }
       ]
     },
-    "last_checked_at": "2026-12-13T09:59:17.966Z",
-    "last_success_at": "2026-12-13T09:59:17.966Z",
-    "last_update": "2026/12/13 18:59:17"
+    "last_checked_at": "2026-12-14T10:39:32.778Z",
+    "last_success_at": "2026-12-14T10:39:32.778Z",
+    "last_update": "2026/12/14 19:39:32"
   }
 }
