@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:15:40.290877+00:00",
+  "generated_at": "2026-12-19T22:00:28.470039+00:00",
   "source": "Apple Japan retail pickup",
   "anchors": {
     "tokyo": "100-0005",
@@ -3204,8 +3204,10 @@
       "jan": "4549995734942",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Black",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3332,8 +3334,10 @@
       "jan": "4549995734997",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Silver",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3460,8 +3464,10 @@
       "jan": "4549995735048",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Burgundy",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3588,8 +3594,10 @@
       "jan": "4549995735093",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Glacier",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3716,8 +3724,10 @@
       "jan": "4549995735147",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Black",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 4,
       "unavailable_store_count": 7,
@@ -3844,8 +3854,10 @@
       "jan": "4549995735192",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Silver",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3972,8 +3984,10 @@
       "jan": "4549995735246",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Burgundy",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -4100,8 +4114,10 @@
       "jan": "4549995735291",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Glacier",
-      "request_successes": 5,
-      "request_errors": [],
+      "request_successes": 4,
+      "request_errors": [
+        "kyoto: TimeoutError: The read operation timed out"
+      ],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
