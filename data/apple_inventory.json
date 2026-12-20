@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:00:28.470039+00:00",
+  "generated_at": "2026-12-20T00:45:58.506557+00:00",
   "source": "Apple Japan retail pickup",
   "anchors": {
     "tokyo": "100-0005",
@@ -3204,10 +3204,8 @@
       "jan": "4549995734942",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Black",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3334,10 +3332,8 @@
       "jan": "4549995734997",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Silver",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3464,10 +3460,8 @@
       "jan": "4549995735048",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Burgundy",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3594,10 +3588,8 @@
       "jan": "4549995735093",
       "apple_price": 344800,
       "name": "iPhone 18 Pro Max 1TB Glacier",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3724,13 +3716,11 @@
       "jan": "4549995735147",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Black",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
-      "available_store_count": 4,
-      "unavailable_store_count": 7,
+      "available_store_count": 3,
+      "unavailable_store_count": 8,
       "stores": [
         {
           "store_number": "R711",
@@ -3757,10 +3747,10 @@
           "store_name": "梅田",
           "state": "大阪府",
           "city": "大阪市",
-          "status": "available",
-          "pickup_display": "available",
+          "status": "unavailable",
+          "pickup_display": "unavailable",
           "store_pick_eligible": true,
-          "pickup_search_quote": "受け取れる日 本日"
+          "pickup_search_quote": "選択できません"
         },
         {
           "store_number": "R005",
@@ -3854,10 +3844,8 @@
       "jan": "4549995735192",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Silver",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -3984,10 +3972,8 @@
       "jan": "4549995735246",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Burgundy",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
@@ -4114,10 +4100,8 @@
       "jan": "4549995735291",
       "apple_price": 449800,
       "name": "iPhone 18 Pro Max 2TB Glacier",
-      "request_successes": 4,
-      "request_errors": [
-        "kyoto: TimeoutError: The read operation timed out"
-      ],
+      "request_successes": 5,
+      "request_errors": [],
       "overall_status": "ok",
       "available_store_count": 11,
       "unavailable_store_count": 0,
